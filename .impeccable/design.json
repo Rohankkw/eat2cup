@@ -1,0 +1,297 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-13T12:50:00Z",
+  "title": "Design System: Eat2Cup",
+  "extensions": {
+    "colorMeta": {
+      "botanical-emerald": {
+        "role": "primary",
+        "displayName": "Botanical Emerald",
+        "canonical": "#0B4A38",
+        "tonalRamp": [
+          "oklch(16% 0.04 162)",
+          "oklch(26% 0.065 162)",
+          "oklch(36% 0.085 162)",
+          "oklch(48% 0.095 162)",
+          "oklch(62% 0.085 162)",
+          "oklch(75% 0.06 162)",
+          "oklch(86% 0.035 162)",
+          "oklch(95% 0.015 162)"
+        ]
+      },
+      "toasted-wafer": {
+        "role": "secondary",
+        "displayName": "Toasted Wafer Gold",
+        "canonical": "#E9BA7D",
+        "tonalRamp": [
+          "oklch(18% 0.035 76)",
+          "oklch(30% 0.055 76)",
+          "oklch(44% 0.075 76)",
+          "oklch(58% 0.09 76)",
+          "oklch(71% 0.095 76)",
+          "oklch(80% 0.09 76)",
+          "oklch(89% 0.055 76)",
+          "oklch(96% 0.02 76)"
+        ]
+      },
+      "roasted-terracotta": {
+        "role": "tertiary",
+        "displayName": "Roasted Terracotta",
+        "canonical": "#A83814",
+        "tonalRamp": [
+          "oklch(17% 0.05 34)",
+          "oklch(29% 0.095 34)",
+          "oklch(42% 0.135 34)",
+          "oklch(51% 0.155 34)",
+          "oklch(62% 0.145 34)",
+          "oklch(74% 0.105 34)",
+          "oklch(86% 0.055 34)",
+          "oklch(95% 0.02 34)"
+        ]
+      },
+      "espresso-ink": {
+        "role": "neutral",
+        "displayName": "Espresso Ink",
+        "canonical": "#1D1108",
+        "tonalRamp": [
+          "oklch(14% 0.025 52)",
+          "oklch(19% 0.028 52)",
+          "oklch(30% 0.032 52)",
+          "oklch(44% 0.03 52)",
+          "oklch(58% 0.025 52)",
+          "oklch(72% 0.018 52)",
+          "oklch(85% 0.012 52)",
+          "oklch(95% 0.006 52)"
+        ]
+      },
+      "warm-buttercream": {
+        "role": "neutral",
+        "displayName": "Warm Buttercream",
+        "canonical": "#FCF6EC",
+        "tonalRamp": [
+          "oklch(18% 0.015 80)",
+          "oklch(30% 0.02 80)",
+          "oklch(44% 0.022 80)",
+          "oklch(58% 0.022 80)",
+          "oklch(72% 0.02 80)",
+          "oklch(84% 0.018 80)",
+          "oklch(92% 0.015 80)",
+          "oklch(97% 0.012 80)"
+        ]
+      },
+      "sage-mist": {
+        "role": "neutral",
+        "displayName": "Sage Mist",
+        "canonical": "#CBE0D7",
+        "tonalRamp": [
+          "oklch(17% 0.02 160)",
+          "oklch(29% 0.025 160)",
+          "oklch(43% 0.028 160)",
+          "oklch(57% 0.028 160)",
+          "oklch(70% 0.026 160)",
+          "oklch(82% 0.022 160)",
+          "oklch(88% 0.018 160)",
+          "oklch(95% 0.01 160)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Uppercase hero statement (SIP. BITE. ZERO WASTE.) only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Uppercase section headers paired with a 3px bottom rule."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Size column titles, Sample Kit titles, bag drawer heading, and construction spec titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Hero subcopy, section notes, construction details, and kit summaries."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Header navigation links, bag trigger, kit audience tags, drawer subtotal label, and tabular size/ruler captions."
+      }
+    },
+    "shadows": [
+      {
+        "name": "hero-cta-lift",
+        "value": "0 14px 28px rgba(15, 8, 4, 0.24)",
+        "purpose": "Separates the buttercream primary action button from the dark emerald left field."
+      },
+      {
+        "name": "hero-cup-drop",
+        "value": "drop-shadow(0 28px 36px rgba(20, 10, 4, 0.36))",
+        "purpose": "Grounds the transparent 3D cup cutout across the vertical seam between primary and secondary fields."
+      },
+      {
+        "name": "ruler-badge-float",
+        "value": "0 12px 24px rgba(0, 0, 0, 0.25)",
+        "purpose": "Lifts the 2px accent-bordered dimension callout next to the hero cup."
+      },
+      {
+        "name": "counter-dock-rise",
+        "value": "0 -10px 30px rgba(15, 8, 4, 0.14)",
+        "purpose": "Casts an upward shadow along the top edge of the cream flavor dock."
+      },
+      {
+        "name": "size-cup-drop",
+        "value": "drop-shadow(0 12px 18px rgba(29, 17, 8, 0.25))",
+        "purpose": "Anchors the three comparative cup silhouettes to their 3px baseline rule."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "Snappy deceleration for 360ms flavor theme transitions, 280ms cup swaps, and button press states."
+      },
+      {
+        "name": "ease-in-out",
+        "value": "cubic-bezier(0.77, 0, 0.175, 1)",
+        "purpose": "Defined symmetric ease token in tokens.css."
+      },
+      {
+        "name": "ease-drawer",
+        "value": "cubic-bezier(0.32, 0.72, 0, 1)",
+        "purpose": "320ms slide-in easing for the right-hand Sample Bag drawer."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce (transform: none; opacity 150-180ms ease)",
+        "purpose": "Drops transform animations while preserving subtle opacity and color transitions."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "1080px"
+      },
+      {
+        "name": "mobile",
+        "value": "780px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Hero CTA",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "High-contrast buttercream primary add-to-bag CTA on dark hero fields, flipping to terracotta on hover.",
+      "html": "<button type=\"button\" class=\"ds-cta-primary\"><span>ADD 12-PACK — $18</span><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></button>",
+      "css": ".ds-cta-primary { background-color: var(--cream, #FCF6EC); color: var(--ink, #1D1108); padding: 18px 32px; border: 0; border-radius: 0; font-family: var(--font-display, 'Archivo Black', sans-serif); font-weight: 400; font-size: 1rem; letter-spacing: 0.04em; text-transform: uppercase; font-variant-numeric: tabular-nums; display: inline-flex; align-items: center; gap: 12px; cursor: pointer; box-shadow: 0 14px 28px rgba(15, 8, 4, 0.24); transition: transform 130ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)), background-color 180ms ease, color 180ms ease; } .ds-cta-primary:hover { background-color: var(--accent, #A83814); color: var(--accent-text, #FCF6EC); } .ds-cta-primary:active { transform: scale(0.97); } .ds-cta-primary:focus-visible { outline: 3px solid var(--accent, #A83814); outline-offset: 3px; }"
+    },
+    {
+      "name": "Header Bag Trigger",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Espresso ink header button with inline bag icon and secondary-tinted tabular pack counter.",
+      "html": "<button type=\"button\" class=\"ds-bag-trigger\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z\"/><path d=\"M3 6h18\"/><path d=\"M16 10a4 4 0 0 1-8 0\"/></svg><span>BAG</span><span class=\"ds-bag-count\">2</span></button>",
+      "css": ".ds-bag-trigger { background-color: var(--ink, #1D1108); color: var(--cream, #FCF6EC); padding: 12px 22px; border: 0; border-radius: 0; font-family: var(--font-body, 'Work Sans', sans-serif); font-size: 0.875rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; display: inline-flex; align-items: center; gap: 10px; cursor: pointer; transition: transform 120ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)), background-color 180ms ease; } .ds-bag-trigger:hover { background-color: var(--accent, #A83814); } .ds-bag-trigger:active { transform: scale(0.97); } .ds-bag-trigger:focus-visible { outline: 3px solid var(--accent, #A83814); outline-offset: 3px; } .ds-bag-count { display: inline-block; min-width: 1.4em; text-align: center; background-color: var(--bg-secondary, #E9BA7D); color: var(--ink, #1D1108); padding: 1px 6px; font-weight: 800; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Size Selector Rail",
+      "kind": "button",
+      "refersTo": "size-tab",
+      "description": "Sharp rectangular radio selector tabs displaying ounce, milliliter, and pack price.",
+      "html": "<div class=\"ds-size-rail\" role=\"radiogroup\" aria-label=\"Select cup size\"><button type=\"button\" class=\"ds-size-btn\"><span class=\"ds-size-oz\">3 OZ</span><span class=\"ds-size-role\">90 ml · $14</span></button><button type=\"button\" class=\"ds-size-btn ds-active\" aria-checked=\"true\"><span class=\"ds-size-oz\">6 OZ</span><span class=\"ds-size-role\">180 ml · $18</span></button><button type=\"button\" class=\"ds-size-btn\"><span class=\"ds-size-oz\">9 OZ</span><span class=\"ds-size-role\">265 ml · $22</span></button></div>",
+      "css": ".ds-size-rail { display: inline-flex; flex-wrap: wrap; gap: 10px; background: var(--bg-primary, #0B4A38); padding: 12px; } .ds-size-btn { background: transparent; border: 2px solid rgba(252, 246, 236, 0.45); border-radius: 0; padding: 10px 16px; text-align: left; min-width: 108px; color: var(--cream, #FCF6EC); cursor: pointer; font-family: var(--font-body, 'Work Sans', sans-serif); transition: background-color 180ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)), border-color 180ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)), transform 120ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)); } .ds-size-btn:not(.ds-active):hover { border-color: var(--cream, #FCF6EC); background-color: rgba(252, 246, 236, 0.08); } .ds-size-btn.ds-active { background-color: var(--accent, #A83814); border-color: var(--accent, #A83814); color: var(--accent-text, #FCF6EC); } .ds-size-btn:active { transform: scale(0.97); } .ds-size-btn:focus-visible { outline: 3px solid var(--accent, #A83814); outline-offset: 3px; } .ds-size-oz { display: block; font-family: var(--font-display, 'Archivo Black', sans-serif); font-weight: 400; font-size: 1rem; letter-spacing: 0.02em; font-variant-numeric: tabular-nums; } .ds-size-role { display: block; font-size: 0.75rem; font-weight: 600; margin-top: 2px; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Sample Kit Card",
+      "kind": "card",
+      "refersTo": "card-kit",
+      "description": "Flat 2px ink-bordered cream card for home and cafe trial boxes with terracotta Add Box button.",
+      "html": "<article class=\"ds-kit-card\"><div><h3 class=\"ds-kit-title\">Home Taster Box</h3><div class=\"ds-kit-audience\">Everyday Kitchen</div><p class=\"ds-kit-summary\">Three 6 oz cups of each signature flavor—built for weekend espresso and dessert pours.</p></div><div class=\"ds-kit-footer\"><div><div class=\"ds-kit-price\">$19</div><div class=\"ds-kit-count\">12 edible cups</div></div><button type=\"button\" class=\"ds-kit-add\">Add Box</button></div></article>",
+      "css": ".ds-kit-card { background-color: var(--cream, #FCF6EC); color: var(--ink, #1D1108); border: 2px solid var(--ink, #1D1108); border-radius: 0; padding: 28px 24px; max-width: 360px; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; font-family: var(--font-body, 'Work Sans', sans-serif); } .ds-kit-title { font-family: var(--font-display, 'Archivo Black', sans-serif); font-weight: 400; font-size: 1.5rem; line-height: 1.05; margin: 0; } .ds-kit-audience { font-size: 0.78rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent, #A83814); margin-top: 6px; } .ds-kit-summary { font-size: 0.94rem; color: #4E3829; line-height: 1.5; margin: 12px 0 0; } .ds-kit-footer { display: flex; align-items: center; justify-content: space-between; padding-top: 16px; border-top: 2px solid rgba(29, 17, 8, 0.15); } .ds-kit-price { font-family: var(--font-display, 'Archivo Black', sans-serif); font-weight: 400; font-size: 1.5rem; font-variant-numeric: tabular-nums; } .ds-kit-count { font-size: 0.8rem; font-weight: 700; font-variant-numeric: tabular-nums; } .ds-kit-add { background-color: var(--accent, #A83814); color: var(--accent-text, #FCF6EC); border: 0; border-radius: 0; padding: 12px 20px; font-family: var(--font-display, 'Archivo Black', sans-serif); font-weight: 400; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.04em; cursor: pointer; transition: transform 120ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)), background-color 160ms ease; } .ds-kit-add:hover { background-color: var(--ink, #1D1108); } .ds-kit-add:active { transform: scale(0.97); } .ds-kit-add:focus-visible { outline: 3px solid var(--accent, #A83814); outline-offset: 3px; }"
+    },
+    {
+      "name": "Flavor Counter Dock",
+      "kind": "nav",
+      "refersTo": "nav-dock",
+      "description": "Anchored cream counter navigation bar with signature 36px top-right radius and terracotta active underline.",
+      "html": "<nav class=\"ds-flavor-dock\" aria-label=\"Choose edible cup flavor\"><button type=\"button\" class=\"ds-dock-item ds-active\" aria-pressed=\"true\"><div><div class=\"ds-dock-name\">Caramel Chai</div><div class=\"ds-dock-temp\">HOT 90°C</div></div></button><button type=\"button\" class=\"ds-dock-item\" aria-pressed=\"false\"><div><div class=\"ds-dock-name\">Matcha Gelato</div><div class=\"ds-dock-temp\">ICED -4°C</div></div></button><button type=\"button\" class=\"ds-dock-item\" aria-pressed=\"false\"><div><div class=\"ds-dock-name\">Dark Cocoa</div><div class=\"ds-dock-temp\">HOT 92°C</div></div></button></nav>",
+      "css": ".ds-flavor-dock { background-color: var(--cream, #FCF6EC); color: var(--ink, #1D1108); border-top-right-radius: 36px; padding: 14px 32px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; box-shadow: 0 -10px 30px rgba(15, 8, 4, 0.14); } .ds-dock-item { display: flex; align-items: center; gap: 10px; padding: 8px 10px; text-align: left; background: transparent; border: 0; border-bottom: 3px solid transparent; cursor: pointer; transition: transform 150ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)), border-color 200ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)), background-color 180ms ease; } .ds-dock-item:hover { transform: translateY(-2px); background-color: rgba(29, 17, 8, 0.04); } .ds-dock-item.ds-active { border-bottom-color: var(--accent, #A83814); background-color: rgba(29, 17, 8, 0.06); } .ds-dock-item:focus-visible { outline: 3px solid var(--accent, #A83814); outline-offset: 3px; } .ds-dock-name { font-family: var(--font-display, 'Archivo Black', sans-serif); font-weight: 400; font-size: 0.875rem; text-transform: uppercase; line-height: 1.1; color: var(--ink, #1D1108); } .ds-dock-temp { font-family: var(--font-body, 'Work Sans', sans-serif); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; color: #5C4332; margin-top: 3px; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Size Spec Column",
+      "kind": "card",
+      "refersTo": "button-secondary",
+      "description": "Flat tabular specification column with top accent rule when selected and full-width espresso ink CTA.",
+      "html": "<article class=\"ds-size-column ds-selected\"><div class=\"ds-size-col-top\"><h3 class=\"ds-size-col-title\">6 OZ</h3><span class=\"ds-size-col-price\">$18 / 12ct</span></div><p class=\"ds-size-col-role\">Chai, Latte &amp; Flat White</p><table class=\"ds-spec-table\"><tbody><tr><th>Capacity</th><td>180 ml</td></tr><tr><th>Height × Rim</th><td>92mm × 74mm</td></tr><tr><th>Hot Pour Hold</th><td>45 min</td></tr></tbody></table><button type=\"button\" class=\"ds-col-btn\">Add 6 OZ Pack — $18</button></article>",
+      "css": ".ds-size-column { background-color: var(--cream, #FCF6EC); color: var(--ink, #1D1108); border-top: 3px solid transparent; padding: 20px 0 0; max-width: 340px; font-family: var(--font-body, 'Work Sans', sans-serif); transition: border-color 180ms ease, transform 200ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)); } .ds-size-column.ds-selected { border-top-color: var(--accent, #A83814); } .ds-size-column:hover { transform: translateY(-4px); } .ds-size-col-top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; } .ds-size-col-title { font-family: var(--font-display, 'Archivo Black', sans-serif); font-weight: 400; font-size: 1.75rem; margin: 0; font-variant-numeric: tabular-nums; } .ds-size-col-price { font-family: var(--font-display, 'Archivo Black', sans-serif); font-weight: 400; font-size: 1.35rem; color: var(--accent, #A83814); font-variant-numeric: tabular-nums; } .ds-size-col-role { font-weight: 700; font-size: 0.95rem; color: #4E3829; margin: 0 0 18px; } .ds-spec-table { width: 100%; border-collapse: collapse; margin-bottom: 22px; font-size: 0.875rem; font-variant-numeric: tabular-nums; } .ds-spec-table tr { border-top: 1px solid rgba(29, 17, 8, 0.16); } .ds-spec-table th { text-align: left; padding: 8px 0; font-weight: 600; color: #5E4534; } .ds-spec-table td { text-align: right; padding: 8px 0; font-weight: 800; } .ds-col-btn { width: 100%; background-color: var(--ink, #1D1108); color: var(--cream, #FCF6EC); border: 0; border-radius: 0; padding: 14px 18px; font-family: var(--font-display, 'Archivo Black', sans-serif); font-weight: 400; font-size: 0.875rem; letter-spacing: 0.05em; text-transform: uppercase; cursor: pointer; font-variant-numeric: tabular-nums; transition: background-color 160ms ease, transform 120ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)); } .ds-col-btn:hover { background-color: var(--accent, #A83814); } .ds-col-btn:active { transform: scale(0.98); } .ds-col-btn:focus-visible { outline: 3px solid var(--accent, #A83814); outline-offset: 3px; }"
+    },
+    {
+      "name": "Bag Drawer Panel & Quantity Stepper",
+      "kind": "custom",
+      "refersTo": "drawer-bag",
+      "description": "4px ink-bordered slide-over drawer header, inline quantity stepper, and full-width primary checkout button.",
+      "html": "<aside class=\"ds-bag-drawer\" aria-label=\"Sample Bag\"><div class=\"ds-drawer-header\"><h2 class=\"ds-drawer-title\">Sample Bag (1)</h2><button type=\"button\" class=\"ds-drawer-close\" aria-label=\"Close bag\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/></svg></button></div><div class=\"ds-drawer-body\"><div class=\"ds-bag-row\"><div class=\"ds-bag-row-info\"><div class=\"ds-bag-row-title\">Caramel Chai · 6 OZ</div><div class=\"ds-bag-row-meta\">12-pack (180 ml · Hot Chai)</div><div class=\"ds-qty-controls\"><button type=\"button\" aria-label=\"Decrease quantity\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/></svg></button><span>1</span><button type=\"button\" aria-label=\"Increase quantity\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"M12 5v14\"/></svg></button></div></div><div class=\"ds-bag-row-price\">$18</div></div></div><div class=\"ds-drawer-footer\"><button type=\"button\" class=\"ds-checkout-btn\">Confirm Local Sample Bag</button></div></aside>",
+      "css": ".ds-bag-drawer { width: 100%; max-width: 440px; background-color: var(--cream, #FCF6EC); color: var(--ink, #1D1108); border-left: 4px solid var(--ink, #1D1108); border-top: 2px solid var(--ink, #1D1108); border-bottom: 2px solid var(--ink, #1D1108); font-family: var(--font-body, 'Work Sans', sans-serif); } .ds-drawer-header { display: flex; align-items: center; justify-content: space-between; padding: 20px 24px; border-bottom: 2px solid var(--ink, #1D1108); } .ds-drawer-title { font-family: var(--font-display, 'Archivo Black', sans-serif); font-weight: 400; font-size: 1.4rem; text-transform: uppercase; margin: 0; font-variant-numeric: tabular-nums; } .ds-drawer-close { width: 40px; height: 40px; border: 2px solid var(--ink, #1D1108); background: transparent; color: var(--ink, #1D1108); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; } .ds-drawer-close:hover { background-color: var(--ink, #1D1108); color: var(--cream, #FCF6EC); } .ds-drawer-close:focus-visible { outline: 3px solid var(--accent, #A83814); outline-offset: 3px; } .ds-drawer-body { padding: 20px 24px; } .ds-bag-row { display: flex; justify-content: space-between; align-items: center; gap: 14px; } .ds-bag-row-title { font-family: var(--font-display, 'Archivo Black', sans-serif); font-weight: 400; font-size: 0.98rem; } .ds-bag-row-meta { font-size: 0.82rem; font-weight: 600; color: #5C4332; } .ds-qty-controls { display: inline-flex; align-items: center; border: 2px solid var(--ink, #1D1108); margin-top: 8px; } .ds-qty-controls button { width: 28px; height: 28px; border: 0; background: transparent; color: var(--ink, #1D1108); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; } .ds-qty-controls button:hover { background-color: rgba(29, 17, 8, 0.08); } .ds-qty-controls button:focus-visible { outline: 3px solid var(--accent, #A83814); outline-offset: 2px; } .ds-qty-controls span { min-width: 28px; text-align: center; font-weight: 800; font-size: 0.85rem; font-variant-numeric: tabular-nums; } .ds-bag-row-price { font-family: var(--font-display, 'Archivo Black', sans-serif); font-weight: 400; font-size: 1.05rem; font-variant-numeric: tabular-nums; } .ds-drawer-footer { padding: 20px 24px; border-top: 2px solid var(--ink, #1D1108); background-color: #FFFFFF; } .ds-checkout-btn { width: 100%; background-color: var(--bg-primary, #0B4A38); color: var(--cream, #FCF6EC); border: 0; border-radius: 0; padding: 16px; font-family: var(--font-display, 'Archivo Black', sans-serif); font-weight: 400; font-size: 0.95rem; letter-spacing: 0.06em; text-transform: uppercase; cursor: pointer; transition: background-color 160ms ease, transform 120ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)); } .ds-checkout-btn:hover { background-color: var(--accent, #A83814); } .ds-checkout-btn:active { transform: scale(0.98); } .ds-checkout-btn:focus-visible { outline: 3px solid var(--accent, #A83814); outline-offset: 3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Confectionery Press Sheet",
+    "overview": "Eat2Cup rejects sterile eco-packaging whites in favor of a bold confectionery press-sheet and split bakery counter. Full-bleed color fields—deep botanical emerald paired with toasted wafer gold on the flagship Caramel Chai palette—stage a monumental waffled biscuit cup right across the color seam, letting physical texture and scale do the selling before a paragraph is ever read.\n\nWhen a visitor selects Matcha Gelato, Dark Cocoa, or Berry Cream, the entire seven-token palette re-keys smoothly (`360ms`) across the hero split, construction band, sample-kits band, and local bag drawer. Crisp rectangular controls, heavy `2px`–`4px` espresso-ink rules, and tabular measurements replace rounded pill clutter so every oz, ml, and hold-time claim reads like a stamped packaging spec.",
+    "keyCharacteristics": [
+      "Edge-to-edge dual color-field blocking (`64%` primary / `36%` secondary) anchored by an isolated 3D cup centerpiece",
+      "Dynamic flavor-driven theming across four complete seven-token palettes (`Caramel Chai`, `Matcha Gelato`, `Dark Cocoa`, `Berry Cream`)",
+      "Ultra-compressed `Archivo Black` display headings paired with `Work Sans` tabular specs (`tabular-nums`)",
+      "Zero pill tags: sharp `0px` rectangular controls and cards, balanced by a single `36px` top-right architectural curve on the bottom-left flavor counter dock"
+    ],
+    "rules": [
+      {
+        "name": "The Flavor-Keyed Seven-Token Rule",
+        "body": "All seven theme custom properties (`--bg-primary`, `--bg-secondary`, `--accent`, `--accent-text`, `--ink`, `--cream`, `--muted-primary`) swap together as a cohesive flavor unit over `360ms`, never mixing accent colors from one flavor onto another flavor's surface.",
+        "section": "colors"
+      },
+      {
+        "name": "The Scarcity of Terracotta Rule",
+        "body": "Reserve `--accent` for active selection states, key prices, focus rings, and secondary kit CTAs rather than large background fills so active controls cut cleanly against both emerald and buttercream.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Spec Rule",
+        "body": "Every ounce, milliliter, millimeter dimension, hold time, temperature, price, and bag count applies `font-variant-numeric: tabular-nums` so switching flavors or sizes never causes horizontal layout jitter.",
+        "section": "typography"
+      },
+      {
+        "name": "The Single-Weight Display Rule",
+        "body": "`Archivo Black` ships exclusively at weight `400`; never synthesize bold weights on display headings or uppercase CTAs.",
+        "section": "typography"
+      },
+      {
+        "name": "The Alternating Band Ground Rule",
+        "body": "Full-width sections alternate distinct color grounds (`hero split` -> `cream` -> `primary` -> `secondary` -> `ink` footer) so each product dimension owns an unmistakable backdrop without card-nesting clutter.",
+        "section": "layout"
+      },
+      {
+        "name": "The Structural Rule Over Card-Shadow Rule",
+        "body": "Content containers (`.kit-card`, `.bag-drawer`, `.size-column`, `.spec-table`) stay flat (`0` box-shadow) and achieve hierarchy through `1px`–`4px` crisp `--ink` borders and background contrast.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Zero-Pill Rule",
+        "body": "Never apply `rounded-full` or pill border-radii to flavor tags, size options, audience labels, or CTAs; reserve `36px` top-right rounding strictly for the desktop flavor counter dock.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do keep all seven flavor CSS custom properties (`--bg-primary`, `--bg-secondary`, `--accent`, `--accent-text`, `--ink`, `--cream`, `--muted-primary`) synchronized when adding or switching flavors.",
+      "Do apply `.tabular` (`font-variant-numeric: tabular-nums`) to every cup capacity, millimeter measurement, temperature badge, hold duration, pack price, and cart count.",
+      "Do retain `3px solid var(--accent)` `:focus-visible` outlines with `3px` offset and `@media (prefers-reduced-motion: reduce)` fallbacks that drop `transform` animations to `none`.",
+      "Do keep copy concise (`max-width: 46ch` on hero subcopy, `38ch` on section notes) and pair every action control with sharp `0px` corners."
+    ],
+    "donts": [
+      "Don't introduce `rounded-full` pill tags, category chips, or rounded buttons anywhere in the storefront.",
+      "Don't place a pre-headline eyebrow or kicker above the hero `h1` (`SIP. BITE. ZERO WASTE.`).",
+      "Don't replace `Archivo Black` or `Work Sans` with generic system/display fonts or synthesize faux weights on `Archivo Black`.",
+      "Don't wrap size comparison columns or construction spec rows in heavy drop-shadowed cards; preserve the flat `2px`–`3px` ruled layout."
+    ]
+  }
+}
