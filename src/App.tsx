@@ -74,21 +74,11 @@ export function App() {
 
         <header className="site-header">
           <a href="#top" className="brand-mark">
-            <svg
-              className="brand-glyph"
-              viewBox="0 0 36 36"
-              fill="none"
-              aria-hidden="true"
-            >
-              <rect x="4" y="4" width="28" height="6" fill="currentColor" />
-              <path
-                d="M7 10H29L25 32H11L7 10Z"
-                fill="var(--bg-secondary)"
-                stroke="currentColor"
-                strokeWidth="2.5"
-              />
-              <path d="M12 15L22 28M24 15L14 28" stroke="#1D1108" strokeWidth="2" />
-            </svg>
+            <img
+              src="/logo.png"
+              alt="Eat2Cup logo"
+              className="brand-logo"
+            />
             <span>EAT2CUP</span>
           </a>
 
@@ -390,7 +380,10 @@ export function App() {
       </section>
 
       <footer className="site-footer">
-        <div className="brand-mark">EAT2CUP</div>
+        <div className="brand-mark">
+          <img src="/logo.png" alt="Eat2Cup logo" className="brand-logo" />
+          <span>EAT2CUP</span>
+        </div>
         <p className="footer-note">
           Frontend design showcase for Eat2Cup edible waffled biscuit cups. Pack prices,
           pack counts, and hold times shown are demonstration catalog figures; cart state
